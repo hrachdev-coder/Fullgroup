@@ -19,7 +19,6 @@ get_header();
 
         <?php
             $sale_product_ids = wc_get_product_ids_on_sale();
-
             $sale_products = [];
 
             if (!empty($sale_product_ids)) {

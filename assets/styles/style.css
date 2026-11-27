@@ -678,11 +678,9 @@ ul.menu  li a {
     position: relative;
 
     display: block;
-
     color: #222;
     text-decoration: none;
-
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 500;
     line-height: 1.5;
 
@@ -1979,7 +1977,7 @@ ul.menu  li a:hover {
 
 .footer-col a:hover {
     color: #4b8f3d;
-    padding-left: 4px;
+   
 }
 
 .footer-menu {
