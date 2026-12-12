@@ -9,6 +9,10 @@ body {
 html,* {
     box-sizing: border-box;
 }
+.site-title,
+.site-description {
+    display: none !important;
+}
 :root {
     --fg-black: #050505;
     --fg-green: #2f6f27;
