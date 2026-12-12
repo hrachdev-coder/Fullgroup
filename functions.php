@@ -201,6 +201,11 @@ require get_template_directory() . '/inc/template-functions.php';
 require get_template_directory() . '/inc/customizer.php';
 
 /**
+ * Google Analytics 4 + lead event tracking.
+ */
+require get_template_directory() . '/inc/analytics.php';
+
+/**
  * Load Jetpack compatibility file.
  */
 if ( defined( 'JETPACK__VERSION' ) ) {
@@ -262,7 +267,7 @@ function full_group_product_phone_button() {
             Հարցեր ունե՞ք ապրանքի վերաբերյալ
         </div>
 
-        <a href="tel:+37409045150" class="product-phone-button">
+        <a href="tel:+37495045150" class="product-phone-button">
             Զանգահարել՝ +374 095 04 51 50
         </a>
        <div class="product-info-subtext">

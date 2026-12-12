@@ -54,7 +54,7 @@ get_header();
                             Մանրամասների համար խնդրում ենք կապվել մեզ հետ։
                         </p>
 
-                        <a href="tel:+37400000000" class="info-call-btn">
+                        <a href="tel:+37495045150" class="info-call-btn">
                             Զանգահարել
                         </a>
                     </section>

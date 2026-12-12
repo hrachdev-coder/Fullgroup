@@ -141,7 +141,7 @@
 
                         <li>
                             <span>Հեռ․</span>
-                            <a href="tel:+374095045150">
+                            <a href="tel:+37495045150">
                                 +374 095045150
                             </a>
                         </li>
@@ -192,11 +192,7 @@
 
 </footer>
 
-<?php wp_footer(); ?>
-
-</body>
-</html>
-</div>
+</div><!-- #page -->
 
 <?php wp_footer(); ?>
 
