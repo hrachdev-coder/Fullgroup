@@ -29,8 +29,7 @@
 			params.item_id = ctx.item.item_id;
 			params.item_name = ctx.item.item_name;
 			params.item_category = ctx.item.item_category;
-			params.currency = ctx.currency;
-			params.value = ctx.item.price;
+			params.item_price = ctx.item.price; // AMD, plain number (GA4 doesn't support AMD as currency)
 		} else if (ctx.category) {
 			params.item_category = ctx.category;
 		}
@@ -46,13 +45,10 @@
 		return 'content';
 	}
 
-	// Product page view (GA4 ecommerce event).
-	if (ctx.item && typeof window.gtag === 'function') {
-		window.gtag('event', 'view_item', {
-			currency: ctx.currency,
-			value: ctx.item.price,
-			items: [ctx.item]
-		});
+	// Product page view. No currency/value: GA4 doesn't support AMD,
+	// the AMD price is sent as a plain number in item_price.
+	if (ctx.item) {
+		send('view_item', { items: [ctx.item] });
 	}
 
 	var messengers = [
