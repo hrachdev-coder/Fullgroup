@@ -79,7 +79,7 @@
 					href="<?php echo esc_url(get_permalink(get_page_by_path('contact-us'))); ?>"
 					class="contact-button"
 				>
-					Կապնվել մեզ հետ
+					Կապվել մեզ հետ
 				</a>
 
 			</div>
@@ -300,7 +300,7 @@
 						href="<?php echo esc_url(get_permalink(get_page_by_path('contact-us'))); ?>"
 						class="contact-button"
 					>
-						Կապնվել մեզ հետ
+						Կապվել մեզ հետ
 					</a>
 
 				</div>

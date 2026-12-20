@@ -206,6 +206,11 @@ require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/analytics.php';
 
 /**
+ * WhatsApp order buttons.
+ */
+require get_template_directory() . '/inc/whatsapp.php';
+
+/**
  * Load Jetpack compatibility file.
  */
 if ( defined( 'JETPACK__VERSION' ) ) {
@@ -270,6 +275,8 @@ function full_group_product_phone_button() {
         <a href="tel:+37495045150" class="product-phone-button">
             Զանգահարել՝ +374 095 04 51 50
         </a>
+
+        <?php full_group_whatsapp_product_button(); ?>
        <div class="product-info-subtext">
     Երաշխիքային ժամկետը՝ <?php echo esc_html( get_field('warranty') ); ?>, ապրանքի առաքման ժամկետը՝ 1-3 աշխատանքային օր
 </div>

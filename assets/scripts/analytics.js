@@ -38,6 +38,7 @@
 	}
 
 	function linkLocation(el) {
+		if (el.closest('.fg-wa-float')) return 'floating';
 		if (el.closest('.product-phone-box')) return 'product';
 		if (el.closest('.mobile-menu')) return 'mobile_menu';
 		if (el.closest('header')) return 'header';

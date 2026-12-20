@@ -1,0 +1,89 @@
+/* =====================================
+   FULL GROUP - WHATSAPP BUTTONS
+===================================== */
+
+.fg-wa-icon {
+	width: 22px;
+	height: 22px;
+	flex-shrink: 0;
+}
+
+/* Product page button */
+.fg-wa-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	margin: 0 0 16px;
+	padding: 13px 22px;
+	border-radius: 8px;
+	background: #25d366;
+	color: #ffffff;
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 1.2;
+	text-decoration: none;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.fg-wa-button:hover,
+.fg-wa-button:focus-visible {
+	background: #1ebe5a;
+	color: #ffffff;
+	transform: translateY(-1px);
+}
+
+.fg-wa-button:focus-visible,
+.fg-wa-float:focus-visible {
+	outline: 3px solid var(--fg-green, #2f6f27);
+	outline-offset: 3px;
+}
+
+/* Floating button */
+.fg-wa-float {
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+	z-index: 9990;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: #25d366;
+	color: #ffffff;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fg-wa-float .fg-wa-icon {
+	width: 30px;
+	height: 30px;
+}
+
+.fg-wa-float:hover {
+	color: #ffffff;
+	transform: scale(1.06);
+	box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24);
+}
+
+@media (max-width: 768px) {
+	.fg-wa-button {
+		display: flex;
+		width: 100%;
+	}
+
+	.fg-wa-float {
+		right: 14px;
+		bottom: 14px;
+		width: 52px;
+		height: 52px;
+	}
+}
+
+@media print {
+	.fg-wa-float {
+		display: none;
+	}
+}

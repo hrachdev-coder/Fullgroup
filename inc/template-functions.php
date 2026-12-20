@@ -35,3 +35,22 @@ function full_group_pingback_header() {
 	}
 }
 add_action( 'wp_head', 'full_group_pingback_header' );
+
+/**
+ * Show the Armenian dram sign (֏) instead of "AMD" in prices.
+ *
+ * Runs at the latest priority so the Currency Switcher plugin
+ * cannot put "AMD" back.
+ *
+ * @param string $symbol   Currency symbol.
+ * @param string $currency Currency code.
+ * @return string
+ */
+function full_group_amd_symbol( $symbol, $currency ) {
+	if ( 'AMD' === $currency ) {
+		return '֏';
+	}
+
+	return $symbol;
+}
+add_filter( 'woocommerce_currency_symbol', 'full_group_amd_symbol', PHP_INT_MAX, 2 );
