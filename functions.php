@@ -272,11 +272,15 @@ function full_group_product_phone_button() {
             Հարցեր ունե՞ք ապրանքի վերաբերյալ
         </div>
 
-        <a href="tel:+37495045150" class="product-phone-button">
-            Զանգահարել՝ +374 095 04 51 50
-        </a>
+        <div class="product-contact-actions">
+            <a href="tel:+37495045150" class="product-phone-button">
+                <svg class="fg-phone-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+                <span>Զանգահարել՝ +374 095 04 51 50</span>
+            </a>
 
-        <?php full_group_whatsapp_product_button(); ?>
+            <?php full_group_whatsapp_product_button(); ?>
+        </div>
+
        <div class="product-info-subtext">
     Երաշխիքային ժամկետը՝ <?php echo esc_html( get_field('warranty') ); ?>, ապրանքի առաքման ժամկետը՝ 1-3 աշխատանքային օր
 </div>

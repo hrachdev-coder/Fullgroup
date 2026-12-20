@@ -8,14 +8,63 @@
 	flex-shrink: 0;
 }
 
-/* Product page button */
+/* Product page: phone + WhatsApp buttons, stacked, same width */
+.product-contact-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 100%;
+	max-width: 440px;
+	min-width: 0;
+	margin: 14px 0 18px;
+}
+
+.product-contact-actions .product-phone-button,
+.product-contact-actions .fg-wa-button {
+	width: 100%;
+	min-width: 0;
+	min-height: 50px;
+	margin: 0;
+	box-sizing: border-box;
+	text-align: center;
+}
+
+.product-contact-actions .product-phone-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	padding: 12px 20px;
+	border: 2px solid var(--fg-green, #2f6f27);
+	border-radius: 8px;
+	background: transparent;
+	color: var(--fg-green, #2f6f27);
+	font-weight: 600;
+	font-size: 15px;
+	line-height: 1.2;
+	text-decoration: none;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.product-contact-actions .product-phone-button:hover,
+.product-contact-actions .product-phone-button:focus-visible {
+	background: var(--fg-green, #2f6f27);
+	color: #ffffff;
+}
+
+.fg-phone-icon {
+	width: 18px;
+	height: 18px;
+	flex-shrink: 0;
+}
+
 .fg-wa-button {
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
 	gap: 10px;
-	margin: 0 0 16px;
-	padding: 13px 22px;
+	padding: 12px 20px;
+	border: 2px solid #25d366;
 	border-radius: 8px;
 	background: #25d366;
 	color: #ffffff;
@@ -23,14 +72,14 @@
 	font-size: 15px;
 	line-height: 1.2;
 	text-decoration: none;
-	transition: background-color 0.2s ease, transform 0.2s ease;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .fg-wa-button:hover,
 .fg-wa-button:focus-visible {
 	background: #1ebe5a;
+	border-color: #1ebe5a;
 	color: #ffffff;
-	transform: translateY(-1px);
 }
 
 .fg-wa-button:focus-visible,
@@ -69,9 +118,8 @@
 }
 
 @media (max-width: 768px) {
-	.fg-wa-button {
-		display: flex;
-		width: 100%;
+	.product-contact-actions {
+		max-width: none;
 	}
 
 	.fg-wa-float {
