@@ -5478,3 +5478,43 @@ ul.menu  li a:hover {
     }
 
 }
+
+/* =========================
+   MOBILE SEARCH
+   On mobile the dark secondary bar stays visible,
+   showing only the product search, full width.
+========================= */
+
+@media (max-width: 768px) {
+
+	.secondary-nav {
+		display: block;
+	}
+
+	.secondary-nav__item,
+	.secondary-nav__dropdown {
+		display: none;
+	}
+
+	.secondary-nav__container {
+		width: 100%;
+		min-height: 0;
+		padding: 10px 16px;
+		box-sizing: border-box;
+	}
+
+	.secondary-nav__search {
+		width: 100%;
+		margin-left: 0;
+	}
+
+	.secondary-search-form {
+		width: 100%;
+		height: 44px;
+	}
+
+	/* 16px stops iPhone from zooming in when the field is tapped */
+	.secondary-search-input {
+		font-size: 16px;
+	}
+}
